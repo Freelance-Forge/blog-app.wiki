@@ -11,3 +11,4 @@ Feature List
 8. Follow any Blogger
 9. Page to redeem coins
 10. Validate for Email (Open Link)
+11. Add Google Ads
